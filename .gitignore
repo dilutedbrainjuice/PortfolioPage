@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.wrangler/
+test-results/
+playwright-report/
+artifacts/
+*.tsbuildinfo
+.env*
+.dev.vars*
+private/
+*.log
